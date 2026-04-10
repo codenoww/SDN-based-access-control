@@ -139,6 +139,28 @@ This confirms that the controller is successfully enforcing access control by in
 
 <img width="1217" height="470" alt="Screenshot 2026-04-10 105250" src="https://github.com/user-attachments/assets/f6f7b801-5fa8-446b-8e8a-b01db31b8da9" />
 
+8.6 Performance Testing using iperf
+
+To evaluate the network performance, iperf was used to measure the bandwidth between hosts.
+
+Command used:
+
+Start server on h1:
+
+h1 iperf -s
+
+Run client on h2:
+
+h2 iperf -c h1
+
+The output shows the amount of data transferred and the bandwidth achieved between the hosts.
+
+For allowed hosts (h1 and h2), the connection is successful and bandwidth is measured.
+
+For blocked hosts (e.g., h3 to h1), the connection fails, demonstrating that access control policies are enforced.
+<img width="1211" height="422" alt="Screenshot from 2026-04-10 14-29-58" src="https://github.com/user-attachments/assets/c97d8593-2484-4f51-97a7-d1d7235cc528" />
+
+
 
 ## 9. Observations
 
