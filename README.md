@@ -123,6 +123,21 @@ Network initialization and host creation.
 
 
 ---
+### 8.5 Flow Table Entries
+
+The flow table in the Open vSwitch switch shows the rules installed dynamically by the controller based on the access control policy.
+
+Command used to view flow entries:
+
+```
+sudo ovs-ofctl dump-flows s1
+```
+
+These flow entries follow the match–action paradigm, where packets matching specific fields (such as source and destination IP) are either forwarded or dropped according to the controller's logic.
+
+This confirms that the controller is successfully enforcing access control by installing appropriate flow rules in the switch.
+
+<img width="1217" height="470" alt="Screenshot 2026-04-10 105250" src="https://github.com/user-attachments/assets/f6f7b801-5fa8-446b-8e8a-b01db31b8da9" />
 
 
 ## 9. Observations
