@@ -88,7 +88,8 @@ h1 ping h2
 
 Successful communication between authorized hosts.
 
-(Add screenshot here)
+<img width="1043" height="558" alt="controller" src="https://github.com/user-attachments/assets/923c89f5-5ab1-41ea-bfcc-6e3fe07b4b39" />
+
 
 ---
 
@@ -100,7 +101,8 @@ h1 ping h3
 
 Destination Host Unreachable.
 
-(Add screenshot here)
+<img width="545" height="217" alt="blocked" src="https://github.com/user-attachments/assets/1307c141-7541-4ac5-9b36-e47daa36c82f" />
+
 
 ---
 
@@ -108,7 +110,8 @@ Destination Host Unreachable.
 
 Shows allowed and blocked traffic logs.
 
-(Add screenshot here)
+<img width="1411" height="922" alt="pingall" src="https://github.com/user-attachments/assets/9f586a42-ef6b-4fe4-93fb-7ed3400eafef" />
+
 
 ---
 
@@ -116,17 +119,11 @@ Shows allowed and blocked traffic logs.
 
 Network initialization and host creation.
 
-(Add screenshot here)
+<img width="1253" height="732" alt="error1" src="https://github.com/user-attachments/assets/e7e90dbd-af2a-402e-9009-1aa23c708955" />
+
 
 ---
 
-### 8.5 Pingall Result
-
-Shows partial connectivity due to access control.
-
-(Add screenshot here)
-
----
 
 ## 9. Observations
 
@@ -142,6 +139,7 @@ This project demonstrates how SDN enables centralized control and dynamic enforc
 
 ---
 
-## 11. Author
+## 11. Author<img width="1043" height="558" alt="controller" src="https://github.com/user-attachments/assets/dcf5b8f7-144f-47cb-b253-1eaf24a132f2" />
+
 
 Anushka
